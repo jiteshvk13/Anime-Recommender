@@ -1,0 +1,9 @@
+pandas
+numpy
+setuptools
+pyyaml
+tensorflow
+matplotlib
+wordcloud
+comet-ml
+dvc

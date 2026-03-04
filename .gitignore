@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data
+data/
+
+# Artifacts
+artifacts/model/
+artifacts/model_checkpoint/
+artifacts/weights/
+artifacts/processed/
+artifacts/raw/
+
+# Logs
+logs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# DVC cache
+.dvc/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
